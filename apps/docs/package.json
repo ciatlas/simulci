@@ -17,7 +17,7 @@
     "@fontsource/ibm-plex-serif": "5.3.0",
     "fumadocs-core": "16.19.11",
     "fumadocs-mdx": "15.6.6",
-    "fumadocs-ui": "npm:@fumadocs/base-ui@16.19.7",
+    "fumadocs-ui": "npm:@fumadocs/base-ui@16.19.11",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
