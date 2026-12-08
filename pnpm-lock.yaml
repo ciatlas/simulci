@@ -436,7 +436,7 @@ importers:
     dependencies:
       '@actions/expressions':
         specifier: ^0.3.61
-        version: 0.3.61
+        version: 0.3.62
       '@actions/workflow-parser':
         specifier: ^0.3.61
         version: 0.3.61
@@ -480,8 +480,8 @@ packages:
   '@actions/exec@3.0.0':
     resolution: {integrity: sha512-6xH/puSoNBXb72VPlZVm7vQ+svQpFyA96qdDBvhB8eNZOE8LtPf9L4oAsfzK/crCL8YZ+19fKYVnM63Sl+Xzlw==}
 
-  '@actions/expressions@0.3.61':
-    resolution: {integrity: sha512-Ig+tXELvTjlqxQAWBQnLNn2dPpNraLMdSnT+vDzDPmJtbNUhIAH/Z9kVT8pZ8UtJi9vUGs8hwHE8JFJmbOnLEA==}
+  '@actions/expressions@0.3.62':
+    resolution: {integrity: sha512-z3cIOc3phey4kAUZeVQaAlphewdR3UGp68wyC9KKypMGS4RYTi+jr/qxTzKGV+CI5HIb7WwJn/8yuORNyOuV2w==}
     engines: {node: '>= 20'}
 
   '@actions/http-client@4.0.1':
@@ -3544,7 +3544,7 @@ snapshots:
     dependencies:
       '@actions/io': 3.0.2
 
-  '@actions/expressions@0.3.61': {}
+  '@actions/expressions@0.3.62': {}
 
   '@actions/http-client@4.0.1':
     dependencies:
@@ -3555,7 +3555,7 @@ snapshots:
 
   '@actions/workflow-parser@0.3.61':
     dependencies:
-      '@actions/expressions': 0.3.61
+      '@actions/expressions': 0.3.62
       cronstrue: 2.59.0
       yaml: 2.9.1
 
@@ -3614,7 +3614,7 @@ snapshots:
 
   '@ciatlas/core@https://codeload.github.com/ciatlas/core/tar.gz/e718844f8459c64bb3a585cd94cff10fef40aec8':
     dependencies:
-      '@actions/expressions': 0.3.61
+      '@actions/expressions': 0.3.62
       '@actions/workflow-parser': 0.3.61
       yaml: 2.9.1
 
