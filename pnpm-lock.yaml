@@ -439,7 +439,7 @@ importers:
         version: 0.3.61
       '@actions/workflow-parser':
         specifier: ^0.3.61
-        version: 0.3.61
+        version: 0.3.62
       '@ciatlas/core':
         specifier: github:ciatlas/core#v2.6.0
         version: https://codeload.github.com/ciatlas/core/tar.gz/e718844f8459c64bb3a585cd94cff10fef40aec8
@@ -484,14 +484,18 @@ packages:
     resolution: {integrity: sha512-Ig+tXELvTjlqxQAWBQnLNn2dPpNraLMdSnT+vDzDPmJtbNUhIAH/Z9kVT8pZ8UtJi9vUGs8hwHE8JFJmbOnLEA==}
     engines: {node: '>= 20'}
 
+  '@actions/expressions@0.3.62':
+    resolution: {integrity: sha512-z3cIOc3phey4kAUZeVQaAlphewdR3UGp68wyC9KKypMGS4RYTi+jr/qxTzKGV+CI5HIb7WwJn/8yuORNyOuV2w==}
+    engines: {node: '>= 20'}
+
   '@actions/http-client@4.0.1':
     resolution: {integrity: sha512-+Nvd1ImaOZBSoPbsUtEhv+1z99H12xzncCkz0a3RuehINE81FZSe2QTj3uvAPTcJX/SCzUQHQ0D1GrPMbrPitg==}
 
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@actions/workflow-parser@0.3.61':
-    resolution: {integrity: sha512-NBjJrbwwrEN3LSN0NAISLpCWQLcPSBjmAIkLXHgjGX8Yql4PiD33ifSAvr9sIMU9uIs8wZiGUnvo9yPIMIfKdg==}
+  '@actions/workflow-parser@0.3.62':
+    resolution: {integrity: sha512-Y+vzxXYDcx3KqoyA8WDxmwWC9kH2e6SLpdSNG7CxDh5qfPDrOIkuqhRdYPwm/aolmXts0/h5tIVQbBoC8vjPkA==}
     engines: {node: '>= 20'}
 
   '@alloc/quick-lru@5.3.0':
@@ -3546,6 +3550,8 @@ snapshots:
 
   '@actions/expressions@0.3.61': {}
 
+  '@actions/expressions@0.3.62': {}
+
   '@actions/http-client@4.0.1':
     dependencies:
       tunnel: 0.0.6
@@ -3553,9 +3559,9 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@actions/workflow-parser@0.3.61':
+  '@actions/workflow-parser@0.3.62':
     dependencies:
-      '@actions/expressions': 0.3.61
+      '@actions/expressions': 0.3.62
       cronstrue: 2.59.0
       yaml: 2.9.1
 
@@ -3615,7 +3621,7 @@ snapshots:
   '@ciatlas/core@https://codeload.github.com/ciatlas/core/tar.gz/e718844f8459c64bb3a585cd94cff10fef40aec8':
     dependencies:
       '@actions/expressions': 0.3.61
-      '@actions/workflow-parser': 0.3.61
+      '@actions/workflow-parser': 0.3.62
       yaml: 2.9.1
 
   '@codemirror/autocomplete@6.20.3':
