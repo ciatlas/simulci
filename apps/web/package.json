@@ -13,7 +13,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
+    "@base-ui/react": "1.10.0",
     "@ciatlas/core": "github:ciatlas/core#v2.6.0",
     "@codemirror/commands": "6.11.1",
     "@codemirror/lang-yaml": "6.1.3",
